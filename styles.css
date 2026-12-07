@@ -1,0 +1,1591 @@
+
+/* =========================================
+   ECOBOTTLE WEBSITE
+   Colour Palette & General Settings
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --forest: #174D35;
+    --sage: #A8C69A;
+    --cream: #F4EEDC;
+    --white: #FFFFFF;
+    --dark-grey: #333B35;
+    --muted: #6D766E;
+    --line: rgba(23, 77, 53, 0.16);
+    --serif: Georgia, 'Times New Roman', serif;
+}
+
+
+/* =========================================
+   RESET & GENERAL
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-grey);
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.site-header {
+    height: 82px;
+    padding: 0 7.2%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: var(--cream);
+
+    position: sticky;
+    top: 0;
+    z-index: 20;
+
+    border-bottom: 1px solid var(--line);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: var(--forest);
+
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -1px;
+}
+
+.brand img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.brand span span {
+    font-weight: 400;
+}
+
+.nav-links {
+    display: flex;
+    gap: 29px;
+
+    color: #48534B;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.nav-links a {
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--forest);
+}
+
+.nav-cta {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--forest);
+
+    border-bottom: 1px solid var(--forest);
+    padding: 8px 0;
+}
+
+.nav-cta:hover {
+    color: var(--sage);
+}
+
+.nav-cta span {
+    margin-left: 12px;
+}
+
+.menu-toggle {
+    display: none;
+
+    background: none;
+    border: none;
+
+    color: var(--forest);
+    font-size: 24px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   COMMON BUTTONS
+========================================= */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+
+    padding: 14px 20px;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    border: none;
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.button-primary {
+    background: var(--forest);
+    color: var(--white);
+}
+
+.button-primary:hover {
+    background: #0F3826;
+    transform: translateY(-2px);
+}
+
+.button-cream {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+.button-cream:hover {
+    background: var(--sage);
+    transform: translateY(-2px);
+}
+
+.text-link {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--forest);
+
+    border-bottom: 1px solid var(--sage);
+    padding: 7px 0;
+}
+
+.text-link span {
+    margin-left: 9px;
+}
+
+
+/* =========================================
+   COMMON SECTION TEXT
+========================================= */
+
+.eyebrow {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    color: var(--forest);
+
+    margin-bottom: 18px;
+}
+
+.section-kicker {
+    font-size: 9px;
+    color: var(--forest);
+
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 45px;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+
+    padding: 75px 10% 50px;
+
+    display: grid;
+    grid-template-columns: 1fr 1.03fr;
+
+    align-items: center;
+    gap: 5%;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-copy {
+    max-width: 540px;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: clamp(43px, 5.2vw, 72px);
+
+    line-height: 1.12;
+    letter-spacing: -3.8px;
+
+    color: var(--forest);
+
+    margin-bottom: 22px;
+    font-weight: 700;
+}
+
+.hero h1 em {
+    font-family: var(--serif);
+    font-weight: 400;
+
+    color: #71966E;
+}
+
+.hero-description {
+    font-size: 13px;
+    max-width: 420px;
+
+    color: #59635B;
+    line-height: 2;
+
+    margin-bottom: 29px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 65px;
+
+    color: #6B766D;
+    font-size: 10px;
+}
+
+.note-icon {
+    width: 28px;
+    height: 28px;
+
+    border: 1px solid var(--sage);
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    color: var(--forest);
+    font-size: 17px;
+}
+
+.hero-visual {
+    position: relative;
+    min-height: 470px;
+}
+
+.hero-image-wrap {
+    height: 465px;
+
+    background: #E4E7D8;
+
+    overflow: hidden;
+
+    border-radius: 48% 48% 4px 4px;
+}
+
+.floating-note {
+    position: absolute;
+    left: -38px;
+    bottom: 45px;
+
+    background: var(--white);
+
+    padding: 15px 19px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    box-shadow: 0 12px 35px #174D3517;
+
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.floating-spark {
+    font-size: 25px;
+    color: var(--forest);
+}
+
+.floating-note strong {
+    color: var(--forest);
+}
+
+.hero-stamp {
+    position: absolute;
+    right: -28px;
+    top: 27px;
+
+    border: 1px solid var(--forest);
+    border-radius: 50%;
+
+    width: 91px;
+    height: 91px;
+
+    display: grid;
+    place-content: center;
+    text-align: center;
+
+    color: var(--forest);
+    font-size: 8px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+
+    transform: rotate(12deg);
+
+    background: #F4EEDCDD;
+}
+
+.hero-stamp strong {
+    font-size: 13px;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 19px;
+    left: 10%;
+    right: 10%;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #879087;
+
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   CAMPAIGN MESSAGE STRIP
+========================================= */
+
+.intro-strip {
+    background: var(--forest);
+    color: var(--white);
+
+    min-height: 72px;
+    padding: 20px 9%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.intro-strip p {
+    font-size: 9px;
+    letter-spacing: 1.7px;
+}
+
+.intro-strip strong {
+    color: var(--sage);
+}
+
+.intro-strip > span {
+    font-size: 20px;
+    color: var(--sage);
+}
+
+
+/* =========================================
+   OUR STORY
+========================================= */
+
+.section {
+    padding: 105px 10%;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10%;
+    align-items: center;
+}
+
+.story-image {
+    height: 440px;
+
+    position: relative;
+
+    background: #DCE5D6;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 17px;
+    left: 17px;
+
+    background: var(--cream);
+
+    padding: 9px 13px;
+
+    font-size: 9px;
+    color: var(--forest);
+}
+
+.story-copy h2 {
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: var(--forest);
+
+    margin-bottom: 22px;
+}
+
+.story-copy h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: #7D9D72;
+}
+
+.story-copy > p:not(.eyebrow) {
+    font-size: 12px;
+    color: #657067;
+
+    line-height: 2.1;
+    margin-bottom: 16px;
+}
+
+.dark-link {
+    display: inline-block;
+    margin-top: 13px;
+}
+
+
+/* =========================================
+   MISSION & VISION
+========================================= */
+
+.mission-section {
+    background: var(--forest);
+
+    padding: 85px 10%;
+
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 8%;
+    align-items: center;
+}
+
+.mission-heading .eyebrow {
+    color: var(--sage);
+}
+
+.mission-heading h2 {
+    font-size: clamp(40px, 4.5vw, 58px);
+
+    line-height: 1.15;
+    color: var(--cream);
+
+    letter-spacing: -2px;
+}
+
+.mission-heading h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: var(--sage);
+}
+
+.mission-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.mission-card {
+    background: #235A40;
+    color: var(--white);
+
+    padding: 25px 24px;
+    min-height: 230px;
+
+    position: relative;
+}
+
+.mission-card-light {
+    background: var(--sage);
+    color: var(--forest);
+}
+
+.card-number {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+
+    font-size: 9px;
+    opacity: 0.65;
+}
+
+.mission-icon {
+    font-size: 24px;
+    color: var(--sage);
+}
+
+.mission-card-light .mission-icon {
+    color: var(--forest);
+}
+
+.mission-card h3 {
+    font-size: 16px;
+    margin: 13px 0 7px;
+}
+
+.mission-card p {
+    font-size: 10px;
+    line-height: 1.9;
+    opacity: 0.86;
+}
+
+
+/* =========================================
+   OUR PRODUCT
+========================================= */
+
+.product-section {
+    background: var(--white);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10%;
+    align-items: center;
+}
+
+.product-copy h2 {
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: var(--forest);
+    margin-bottom: 19px;
+}
+
+.product-copy h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: #7D9D72;
+}
+
+.product-copy > p:not(.eyebrow) {
+    font-size: 12px;
+    color: #657067;
+    line-height: 2.1;
+}
+
+.feature-list {
+    list-style: none;
+    margin: 27px 0 30px;
+}
+
+.feature-list li {
+    display: flex;
+    gap: 13px;
+
+    margin: 17px 0;
+    align-items: flex-start;
+}
+
+.feature-list li > span {
+    width: 22px;
+    height: 22px;
+
+    flex: none;
+
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    background: #E8F0E4;
+    color: var(--forest);
+
+    font-size: 12px;
+}
+
+.feature-list strong,
+.feature-list small {
+    display: block;
+}
+
+.feature-list strong {
+    font-size: 11px;
+    color: var(--forest);
+}
+
+.feature-list small {
+    font-size: 9px;
+    color: #798178;
+    margin-top: 3px;
+}
+
+.product-showcase {
+    background: var(--cream);
+    padding: 22px;
+}
+
+.product-photo {
+    height: 440px;
+    background: #E7E9DD;
+}
+
+.product-photo-label {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 17px 2px 0;
+
+    color: var(--forest);
+    font-size: 8px;
+    letter-spacing: 1.2px;
+}
+
+.product-photo-label strong {
+    font-size: 9px;
+}
+
+
+/* =========================================
+   BOTTLE COLLECTION
+========================================= */
+
+.collection-section {
+    padding: 100px 10%;
+    background: var(--cream);
+}
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    margin-bottom: 38px;
+    gap: 40px;
+}
+
+.collection-heading h2 {
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: var(--forest);
+}
+
+.collection-heading h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: #7D9D72;
+}
+
+.collection-heading > p {
+    max-width: 270px;
+
+    font-size: 11px;
+    color: #69736B;
+
+    line-height: 2;
+}
+
+.bottle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.bottle-card {
+    border: 1px solid transparent;
+    padding: 0;
+
+    background: transparent;
+
+    text-align: left;
+    color: var(--dark-grey);
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.bottle-card:hover,
+.bottle-card.selected {
+    border-color: var(--sage);
+    transform: translateY(-4px);
+}
+
+.bottle-image {
+    height: 310px;
+
+    display: block;
+    padding: 17px;
+
+    background: #E8EADF;
+    overflow: hidden;
+}
+
+.bottle-image img {
+    transition: transform 0.4s;
+}
+
+.bottle-card:hover img {
+    transform: scale(1.04);
+}
+
+.cream-image {
+    background: #E9E4D7;
+}
+
+.forest-image {
+    background: #DCE5D8;
+}
+
+.bottle-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 13px;
+
+    background: var(--white);
+}
+
+.bottle-meta strong,
+.bottle-meta small {
+    display: block;
+}
+
+.bottle-meta strong {
+    font-size: 12px;
+    color: var(--forest);
+}
+
+.bottle-meta small {
+    font-size: 9px;
+    color: #8A9289;
+}
+
+.bottle-meta i {
+    font-style: normal;
+    color: var(--forest);
+    font-size: 17px;
+}
+
+.selection-hint {
+    text-align: center;
+
+    font-size: 8px;
+    letter-spacing: 1.7px;
+
+    color: #899188;
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   WHY CHOOSE ECOBOTTLE
+========================================= */
+
+.why-section {
+    background: #E9EDDF;
+    padding: 90px 10%;
+}
+
+.why-top {
+    text-align: center;
+}
+
+.why-top h2 {
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: var(--forest);
+    margin-bottom: 45px;
+}
+
+.why-top h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: #7D9D72;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid #CBD6C6;
+    border-bottom: 1px solid #CBD6C6;
+}
+
+.why-grid article {
+    padding: 27px 20px;
+    border-right: 1px solid #CBD6C6;
+}
+
+.why-grid article:last-child {
+    border: none;
+}
+
+.why-grid article > span {
+    font-size: 9px;
+    color: #82977D;
+}
+
+.why-grid h3 {
+    font-size: 13px;
+    color: var(--forest);
+    margin: 18px 0 7px;
+}
+
+.why-grid p {
+    font-size: 10px;
+    color: #69736B;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   REFILL MOVEMENT
+========================================= */
+
+.movement-section {
+    background: var(--forest);
+
+    padding: 85px 10%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+    overflow: hidden;
+}
+
+.movement-content {
+    max-width: 560px;
+}
+
+.movement-content .eyebrow {
+    color: var(--sage);
+}
+
+.movement-content h2 {
+    font-size: clamp(40px, 5vw, 62px);
+
+    line-height: 1.12;
+    color: var(--cream);
+
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.movement-content h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: var(--sage);
+}
+
+.movement-content > p:not(.eyebrow) {
+    font-size: 11px;
+    color: #D4DFD1;
+
+    max-width: 420px;
+    margin-bottom: 25px;
+}
+
+.movement-mark {
+    width: 230px;
+    height: 230px;
+
+    border: 1px solid #8EAE87;
+    border-radius: 50%;
+
+    display: grid;
+    place-content: center;
+    text-align: center;
+
+    color: var(--sage);
+    font-size: 11px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+
+    transform: rotate(10deg);
+    flex: none;
+}
+
+.movement-mark strong {
+    font-size: 23px;
+    color: var(--cream);
+}
+
+.movement-mark span {
+    font-size: 25px;
+}
+
+
+/* =========================================
+   SUSTAINABILITY
+========================================= */
+
+.sustainability-section {
+    padding: 100px 10%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10%;
+    align-items: center;
+
+    background: var(--white);
+}
+
+.sustainability-image {
+    height: 390px;
+    background: #DCE5D6;
+}
+
+.sustainability-copy h2 {
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: var(--forest);
+    margin-bottom: 18px;
+}
+
+.sustainability-copy h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: #7D9D72;
+}
+
+.sustainability-copy > p:not(.eyebrow) {
+    font-size: 12px;
+    color: #657067;
+    line-height: 2.1;
+    margin-bottom: 16px;
+}
+
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.faq-section {
+    padding: 100px 10%;
+    background: var(--cream);
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 10%;
+}
+
+.faq-grid h2 {
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: var(--forest);
+}
+
+.faq-grid h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: #7D9D72;
+}
+
+.faq-intro {
+    font-size: 11px;
+    color: #768076;
+    max-width: 240px;
+}
+
+.faq-list details {
+    border-bottom: 1px solid #D9DFD3;
+    padding: 17px 0;
+}
+
+.faq-list summary {
+    list-style: none;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    color: var(--forest);
+}
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-list summary span {
+    font-size: 18px;
+    font-weight: 300;
+    transition: 0.2s;
+}
+
+.faq-list details[open] summary span {
+    transform: rotate(45deg);
+}
+
+.faq-list details p {
+    font-size: 10px;
+    color: #717B72;
+
+    line-height: 2;
+    max-width: 550px;
+
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   PLEDGE FORM
+========================================= */
+
+.pledge-section {
+    background: #E8EDDF;
+
+    padding: 80px 10%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10%;
+    align-items: center;
+}
+
+.pledge-copy h2 {
+    font-size: clamp(36px, 4vw, 52px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    color: var(--forest);
+    margin-bottom: 16px;
+}
+
+.pledge-copy h2 em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: #7D9D72;
+}
+
+.pledge-copy > p:not(.eyebrow) {
+    font-size: 12px;
+    color: #657067;
+    line-height: 2.1;
+}
+
+.pledge-form {
+    background: var(--white);
+    padding: 28px 30px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.pledge-form label {
+    font-size: 10px;
+    color: var(--forest);
+
+    font-weight: 600;
+    margin: 10px 0 6px;
+}
+
+.pledge-form input:not([type="checkbox"]) {
+    border: 1px solid #DCE3D8;
+
+    padding: 12px 13px;
+
+    font-size: 10px;
+    outline: none;
+
+    background: var(--white);
+}
+
+.pledge-form input:focus {
+    border-color: var(--forest);
+}
+
+.pledge-form .check-label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font-weight: 400;
+    color: #69736B;
+
+    margin: 17px 0;
+}
+
+.check-label input {
+    accent-color: var(--forest);
+}
+
+.pledge-form .button {
+    align-self: flex-start;
+}
+
+.form-message {
+    font-size: 9px;
+    color: #879087;
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+    background: #103B29;
+    color: var(--cream);
+
+    padding: 42px 10% 20px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.4fr;
+
+    align-items: center;
+
+    padding-bottom: 35px;
+}
+
+.footer-brand {
+    color: var(--cream);
+}
+
+.footer-main > p {
+    font-size: 9px;
+    letter-spacing: 1.6px;
+    color: var(--sage);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+
+    font-size: 9px;
+    color: #D3DFD1;
+}
+
+.footer-bottom {
+    border-top: 1px solid #FFFFFF30;
+
+    padding-top: 17px;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 8px;
+    color: #B5C5B4;
+    letter-spacing: 0.5px;
+}
+
+.footer-bottom a {
+    color: var(--sage);
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .site-header {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .hero {
+        padding-left: 7%;
+        padding-right: 7%;
+        gap: 4%;
+    }
+
+    .hero-visual {
+        min-height: 390px;
+    }
+
+    .hero-image-wrap {
+        height: 390px;
+    }
+
+    .section,
+    .collection-section,
+    .why-section,
+    .faq-section {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .mission-section,
+    .movement-section,
+    .sustainability-section,
+    .pledge-section {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .bottle-image {
+        height: 260px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 680px) {
+
+    body {
+        font-size: 13px;
+    }
+
+    .site-header {
+        height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+
+        background: var(--cream);
+
+        padding: 20px 7%;
+
+        flex-direction: column;
+        gap: 13px;
+
+        border-bottom: 1px solid var(--line);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+
+    /* HERO MOBILE */
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+
+        align-items: stretch;
+
+        padding: 55px 7% 60px;
+        gap: 38px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        letter-spacing: -2.5px;
+    }
+
+    .hero-visual {
+        min-height: 340px;
+        margin: 0 12px;
+    }
+
+    .hero-image-wrap {
+        height: 340px;
+    }
+
+    .hero-note {
+        margin-top: 35px;
+    }
+
+    .hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 7px;
+    }
+
+    .floating-note {
+        left: -12px;
+        bottom: 25px;
+    }
+
+    .hero-stamp {
+        right: -16px;
+        width: 75px;
+        height: 75px;
+    }
+
+
+    /* CAMPAIGN MESSAGE */
+
+    .intro-strip {
+        padding: 18px 7%;
+
+        flex-wrap: wrap;
+        justify-content: center;
+
+        text-align: center;
+        gap: 8px 16px;
+    }
+
+    .intro-strip p {
+        font-size: 8px;
+    }
+
+
+    /* GENERAL SECTIONS */
+
+    .section {
+        padding: 70px 7%;
+    }
+
+    .section-kicker {
+        margin-bottom: 28px;
+    }
+
+    .story-grid,
+    .product-grid,
+    .sustainability-section,
+    .faq-grid,
+    .pledge-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .story-image {
+        height: 330px;
+        order: 2;
+    }
+
+    .story-copy {
+        order: 1;
+    }
+
+    .story-copy h2,
+    .product-copy h2,
+    .collection-heading h2,
+    .why-top h2,
+    .sustainability-copy h2,
+    .faq-grid h2,
+    .pledge-copy h2 {
+        font-size: 40px;
+    }
+
+
+    /* MISSION & VISION */
+
+    .mission-section {
+        padding: 65px 7%;
+
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .mission-cards {
+        gap: 10px;
+    }
+
+    .mission-card {
+        padding: 20px 16px;
+        min-height: 230px;
+    }
+
+
+    /* COLLECTION */
+
+    .collection-section {
+        padding: 70px 7%;
+    }
+
+    .collection-heading {
+        display: block;
+    }
+
+    .collection-heading > p {
+        margin-top: 18px;
+    }
+
+    .bottle-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .bottle-image {
+        height: 300px;
+    }
+
+
+    /* WHY CHOOSE */
+
+    .why-section {
+        padding: 70px 7%;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .why-grid article:nth-child(2) {
+        border-right: none;
+    }
+
+    .why-grid article:nth-child(-n+2) {
+        border-bottom: 1px solid #CBD6C6;
+    }
+
+
+    /* MOVEMENT */
+
+    .movement-section {
+        padding: 65px 7%;
+        display: block;
+    }
+
+    .movement-mark {
+        width: 155px;
+        height: 155px;
+
+        margin: 40px auto 0;
+
+        font-size: 8px;
+    }
+
+    .movement-mark strong {
+        font-size: 17px;
+    }
+
+
+    /* SUSTAINABILITY */
+
+    .sustainability-section {
+        padding: 70px 7%;
+    }
+
+    .sustainability-image {
+        height: 300px;
+    }
+
+
+    /* FAQ */
+
+    .faq-section {
+        padding: 70px 7%;
+    }
+
+
+    /* PLEDGE */
+
+    .pledge-section {
+        padding: 65px 7%;
+    }
+
+    .pledge-form {
+        padding: 23px 20px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .footer-links {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .footer-bottom {
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .product-photo {
+        height: 350px;
+    }
+
+}
